@@ -21,6 +21,20 @@ Un array (matriz) es una colección de elementos y puede contener valores de dis
 let Nombre_array= [Elementos]; // Sintaxis Array Estático
 ```
 
+### Acceder a elementos de un Array
+
+Cada valor en un array se llama elemento, y cada elemento tiene un índice. Los índices comienzan desde 0 hasta la longitud del arreglo menos uno (**n-1**). Para acceder a un elemento de un array, podemos usar su índice dentro de corchetes.
+
+**Ejemplo**
+
+```js
+let letters[] = {'a', 'b', 'c', 'd', 'e', 'f', 'g'};
+Console.log(letters[0]); // Imprime  a 
+Console.log(letters[1]); // Imprime  b 
+Console.log(letters[4]); // Imprime  e 
+Console.log(letters[6]); // Imprime  g 
+```
+
 ### Propiedades de Arrays
 
 | Propiedad | Definición | Ejemplo |
@@ -31,7 +45,7 @@ let Nombre_array= [Elementos]; // Sintaxis Array Estático
 
 ## Ejemplo Practico
 
-1. [Arrays](/01_Fundamentos/06_Estructuras_de_Datos/)
+1. [Arrays](/01_Fundamentos/06_Estructuras_de_Datos/02_Array.js)
 
 ---
 
