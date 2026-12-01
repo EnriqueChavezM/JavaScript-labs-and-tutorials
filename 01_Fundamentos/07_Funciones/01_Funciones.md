@@ -50,6 +50,18 @@ functionName(value1, value2, value3, ...)
 > [!NOTE]
 > Podemos nombrar los parámetros como queramos y escribir tantos argumentos como necesitemos.
 
+#### Parámetros por defecto
+
+Los parámetros por defecto permiten que las funciones tengan **valores preestablecidos** cuando no se proporciona ningún argumento. Utiliza el operador `=` en la definición de la función:
+
+***Sintaxis***
+
+```js
+function functionName(param1, param2 = defaultValue) {
+    // Cuerpo de la función
+}
+```
+
 ### Retorno
 
 La sentencia `return` especifica el valor que una función produce como salida
@@ -107,6 +119,39 @@ La palabra clave `function` va seguida de un nombre opcional para la función. S
 
 > [!NOTE]
 > Las expresiones de función se suelen usar cuando quieres pasar una función como argumento a otra función o cuando quieres crear una función sobre la marcha.
+
+---
+
+## Funciones de flecha
+
+Las funciones de flecha proporcionan una sintaxis más corta para escribir funciones. Siempre *son anónimas* y no tienen su propio enlace `this`.
+
+***Sintaxis***
+
+```js
+(param1, param2) => {
+    // Cuerpo de la función
+    return value;
+}
+```
+
+- Para expresiones simples, puedes omitir las llaves y `return`:
+
+```js
+let add = (a, b) => a + b;
+```
+
+- Para parámetros únicos, los paréntesis son opcionales:
+
+```js
+let square = x => x * x;
+```
+
+- Para casos sin parámetros, usa paréntesis vacíos:
+
+```js
+let greet = () => console.log("Hello!");
+```
 
 ---
 
