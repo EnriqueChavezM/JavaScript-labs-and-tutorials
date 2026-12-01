@@ -161,6 +161,7 @@ let greet = () => console.log("Hello!");
    1. [Argumentos y Parámetros](/01_Fundamentos/07_Funciones/03_Argumenos_Parametros.js)
    2. [Tipos de Retorno](/01_Fundamentos/07_Funciones/04_Tipos_retorno.cpp)
 2. [Expresión de Función](/01_Fundamentos/07_Funciones/05_Exprecion_Funcion.js)
+3. [Función Flecha](/01_Fundamentos/07_Funciones/06_Funcion_Flecha.js)
 
 ---
 
