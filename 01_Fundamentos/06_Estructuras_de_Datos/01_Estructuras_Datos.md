@@ -62,6 +62,25 @@ console.log(myArray); //Salida: ["apple", "orange", "cherry"]
 | `lastIndexOf(element)` | Devuelve el índice de la última aparición de un elemento en el array, o -1 si no se encuentra. | `let index = myArray.lastIndexOf(30);` |
 | `includes(element)` | Devuelve true si el array contiene el elemento especificado, de lo contrario devuelve false. | `let hasBanana = myArray.includes("banana");` |
 
+### Iterar sobre Arrays
+
+La iteración consiste en recorrer los elementos de una secuencia uno por uno. Con los arreglos, podemos acceder a cada elemento de forma sistemática usando distintos métodos.
+
+La forma más común de recorrer un array es usando un bucle for junto con la propiedad `.length`.
+
+**Ejemplo**
+
+```js
+let fruits = ["apple", "banana", "orange"];
+for (let i = 0; i < fruits.length; i++) {
+    console.log(fruits[i]);
+}
+//Salida:
+//apple
+//banana
+//orange
+```
+
 ---
 
 ## Ejemplo Practico
@@ -69,6 +88,8 @@ console.log(myArray); //Salida: ["apple", "orange", "cherry"]
 1. [Arrays](/01_Fundamentos/06_Estructuras_de_Datos/02_Array.js)
    1. [Acceso a elementos de array](/01_Fundamentos/06_Estructuras_de_Datos/03_Acceso_Elementos_Array.js)
    2. [Modificación de elementos](/01_Fundamentos/06_Estructuras_de_Datos/04_Modificar_elementos.js)
+   3. [Métodos de Array](/01_Fundamentos/06_Estructuras_de_Datos/05_Métodos_Array.js)
+   4. [Iterar sobre Arrays](/01_Fundamentos/06_Estructuras_de_Datos/06_Iterar_Arrays.js)
 
 ---
 
