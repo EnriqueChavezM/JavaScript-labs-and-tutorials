@@ -47,11 +47,20 @@ console.log(myArray); //Salida: ["apple", "orange", "cherry"]
                       //banana se cambió por una orange
 ```
 
-### Propiedades de Arrays
+### Métodos de Array
 
-| Propiedad | Definición | Ejemplo |
+| Método | Definición | Ejemplo |
 | :---: | :--- | :--- |
-| `.length` | Comprobar la longitud del array | `let length = myArray.length;` |
+| `length` | Comprobar la longitud del array | `let length = myArray.length;` |
+| `push(element)` | Añade un elemento al final del array | `myArray.push("Elemento");` |
+| `pop()` | Elimina un elemento del final del array y lo devuelve | `let lastElement = myArray.pop();` |
+| `shift()` | Elimina un elemento del principio del array y lo devuelve | `let firstElement = myArray.shift();` |
+| `unshift(element)` | Añade un elemento al principio del array | `myArray.unshift(0);` |
+| `sort()` | Ordena los elementos de un array. | `myArray.sort();` |
+| `reverse()` | Invierte el orden de los elementos en un array. | `myArray.reverse();` |
+| `indexOf(element)` | Devuelve el índice de la primera aparición de un elemento en el array, o -1 si no se encuentra. | `let index = myArray.indexOf(30);` |
+| `lastIndexOf(element)` | Devuelve el índice de la última aparición de un elemento en el array, o -1 si no se encuentra. | `let index = myArray.lastIndexOf(30);` |
+| `includes(element)` | Devuelve true si el array contiene el elemento especificado, de lo contrario devuelve false. | `let hasBanana = myArray.includes("banana");` |
 
 ---
 
