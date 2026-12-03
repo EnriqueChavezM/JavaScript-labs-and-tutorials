@@ -295,6 +295,21 @@ for (let x = 0; x < rows; x++) {
 */
 ```
 
+### Bucle `for...of`
+
+El bucle `for...of` ofrece una forma sencilla de iterar sobre los valores de objetos iterables, como *matrices, cadenas, mapas, conjuntos* y más. Combina la concisión de `forEach` con la posibilidad de usar break y continue.
+
+***Sintaxis***
+
+```js
+for (const element of iterable) {
+    // Código que se ejecutará para cada elemento
+}
+```
+
+- `element`: En cada iteración, el siguiente valor del objeto iterable se asigna a esta variable.
+- `iterable`: El objeto cuyos elementos se están recorriendo (por ejemplo, un arreglo o una cadena).
+
 ### Control de Bucle
 
 Existen algunas instrucciones especiales para controlar el flujo de ejecución dentro de los bucles.
