@@ -63,6 +63,10 @@ console.log(myArray); //Salida: ["apple", "orange", "cherry"]
 | `includes(element)` | Devuelve true si el array contiene el elemento especificado, de lo contrario devuelve false. | `let hasBanana = myArray.includes("banana");` |
 | `forEach` | Permite recorrer una secuencia mientras realizas un seguimiento de cada elemento. |  `fruits.forEach((fruit, index)` |
 | `slice(start, stop)` | Nos permite extraer porciones de un arreglo. Cuando se omite stop, slice llega hasta el final | `console.log(numbers.slice(2, 6));// Salida: [2, 3, 4, 5]`|
+| `concat()` | Combina dos o más arreglos y devuelve un nuevo arreglo, sin modificar los arreglos originales. | `let combined = arr1.concat(arr2);` |
+| `join(separator)` | Une todos los elementos de un arreglo en una cadena, separados por el separador especificado (opcional). | `let joined = fruits.join(", ");` |
+| `splice(start, deleteCount, item1, item2, ...)` | Cambia el contenido de una matriz eliminando, reemplazando o agregando elementos. Modifica la matriz original y devuelve una matriz que contiene los elementos eliminados (si los hay). | `let removed = numbers.splice(2, 2, 6, 7);` |
+| `split(separator, limit)` | Divide una cadena en una matriz de subcadenas según el separador especificado. La cadena original no se modifica. El parámetro opcional limit establece el número máximo de elementos de la matriz devuelta; el resto de la cadena se omite. | `let limited = text.split(",", 2);` |
 
 ### Iterar sobre Arrays
 
@@ -120,8 +124,9 @@ La iteración consiste en recorrer los elementos de una secuencia uno por uno. C
 1. [Arrays](/01_Fundamentos/06_Estructuras_de_Datos/02_Array.js)
    1. [Acceso a elementos de array](/01_Fundamentos/06_Estructuras_de_Datos/03_Acceso_Elementos_Array.js)
    2. [Modificación de elementos](/01_Fundamentos/06_Estructuras_de_Datos/04_Modificar_elementos.js)
-   3. [Métodos de Array](/01_Fundamentos/06_Estructuras_de_Datos/05_Métodos_Array.js)
-   4. *Iterar sobre Arrays*
+   3. [Métodos de Array I](/01_Fundamentos/06_Estructuras_de_Datos/05_Métodos_Array.js)
+   4. [Métodos de Array II](/01_Fundamentos/06_Estructuras_de_Datos/09_Métodos_ArrayII.js)
+   6. *Iterar sobre Arrays*
       1. [Con Ciclo `For`](/01_Fundamentos/06_Estructuras_de_Datos/06_Iterar_Arrays_for.js)
       2. [Con `forEach`](/01_Fundamentos/06_Estructuras_de_Datos/07_Iterar_Arrays_forEach.js)
       3. [Con `for...of`](/01_Fundamentos/06_Estructuras_de_Datos/08_Iterar_Arrays_for_of.js)
