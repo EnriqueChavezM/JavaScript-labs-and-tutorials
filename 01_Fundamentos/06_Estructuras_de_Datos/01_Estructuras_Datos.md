@@ -96,7 +96,21 @@ La iteración consiste en recorrer los elementos de una secuencia uno por uno. C
   // Index 1: banana
   // Index 2: orange
   ```
-  
+
+- Usando `for...of`:
+
+  **Ejemplo**
+
+  ```js
+  const fruits = ["apple", "banana", "orange"];
+  for (const fruit of fruits) {
+    console.log(fruit);
+  }
+  // Salida:
+  // apple
+  // banana
+  // orange
+  ```
 
 ---
 
@@ -109,6 +123,7 @@ La iteración consiste en recorrer los elementos de una secuencia uno por uno. C
    4. *Iterar sobre Arrays*
       1. [Con Ciclo `For`](/01_Fundamentos/06_Estructuras_de_Datos/06_Iterar_Arrays_for.js)
       2. [Con `forEach`](/01_Fundamentos/06_Estructuras_de_Datos/07_Iterar_Arrays_forEach.js)
+      3. [Con `for...of`](/01_Fundamentos/06_Estructuras_de_Datos/08_Iterar_Arrays_for_of.js)
 
 ---
 
