@@ -61,25 +61,42 @@ console.log(myArray); //Salida: ["apple", "orange", "cherry"]
 | `indexOf(element)` | Devuelve el índice de la primera aparición de un elemento en el array, o -1 si no se encuentra. | `let index = myArray.indexOf(30);` |
 | `lastIndexOf(element)` | Devuelve el índice de la última aparición de un elemento en el array, o -1 si no se encuentra. | `let index = myArray.lastIndexOf(30);` |
 | `includes(element)` | Devuelve true si el array contiene el elemento especificado, de lo contrario devuelve false. | `let hasBanana = myArray.includes("banana");` |
+| `forEach` | Permite recorrer una secuencia mientras realizas un seguimiento de cada elemento. |  `fruits.forEach((fruit, index)` |
 
 ### Iterar sobre Arrays
 
 La iteración consiste en recorrer los elementos de una secuencia uno por uno. Con los arreglos, podemos acceder a cada elemento de forma sistemática usando distintos métodos.
 
-La forma más común de recorrer un array es usando un bucle for junto con la propiedad `.length`.
+- Usando bucle `for` junto con el método `length`:
 
-**Ejemplo**
+  **Ejemplo**
 
-```js
-let fruits = ["apple", "banana", "orange"];
-for (let i = 0; i < fruits.length; i++) {
-    console.log(fruits[i]);
-}
-//Salida:
-//apple
-//banana
-//orange
-```
+  ```js
+  let fruits = ["apple", "banana", "orange"];
+  for (let i = 0; i < fruits.length; i++) {
+      console.log(fruits[i]);
+  }
+  //Salida:
+  //apple
+  //banana
+  //orange
+  ```
+
+- Usando `forEach`:
+
+  **Ejemplo**
+
+  ```js
+  let fruits = ["apple", "banana", "orange"];
+  fruits.forEach((fruit, index) => {
+    console.log(`Index ${index}: ${fruit}`);
+  });
+  // Salida
+  // Index 0: apple
+  // Index 1: banana
+  // Index 2: orange
+  ```
+  
 
 ---
 
@@ -89,7 +106,9 @@ for (let i = 0; i < fruits.length; i++) {
    1. [Acceso a elementos de array](/01_Fundamentos/06_Estructuras_de_Datos/03_Acceso_Elementos_Array.js)
    2. [Modificación de elementos](/01_Fundamentos/06_Estructuras_de_Datos/04_Modificar_elementos.js)
    3. [Métodos de Array](/01_Fundamentos/06_Estructuras_de_Datos/05_Métodos_Array.js)
-   4. [Iterar sobre Arrays](/01_Fundamentos/06_Estructuras_de_Datos/06_Iterar_Arrays.js)
+   4. *Iterar sobre Arrays*
+      1. [Con Ciclo `For`](/01_Fundamentos/06_Estructuras_de_Datos/06_Iterar_Arrays_for.js)
+      2. [Con `forEach`](/01_Fundamentos/06_Estructuras_de_Datos/07_Iterar_Arrays_forEach.js)
 
 ---
 
