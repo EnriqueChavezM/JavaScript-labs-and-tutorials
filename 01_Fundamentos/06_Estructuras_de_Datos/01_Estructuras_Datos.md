@@ -62,6 +62,7 @@ console.log(myArray); //Salida: ["apple", "orange", "cherry"]
 | `lastIndexOf(element)` | Devuelve el índice de la última aparición de un elemento en el array, o -1 si no se encuentra. | `let index = myArray.lastIndexOf(30);` |
 | `includes(element)` | Devuelve true si el array contiene el elemento especificado, de lo contrario devuelve false. | `let hasBanana = myArray.includes("banana");` |
 | `forEach` | Permite recorrer una secuencia mientras realizas un seguimiento de cada elemento. |  `fruits.forEach((fruit, index)` |
+| `slice(start, stop)` | Nos permite extraer porciones de un arreglo. Cuando se omite stop, slice llega hasta el final | `console.log(numbers.slice(2, 6));// Salida: [2, 3, 4, 5]`|
 
 ### Iterar sobre Arrays
 
